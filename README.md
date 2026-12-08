@@ -25,3 +25,9 @@ A clean, Character.AI-inspired interface theme for SillyTavern featuring a two-s
 
 * Created by **@JJoshOfficial** ([X](https://x.com/JJoshOfficial) | [GitHub](https://github.com/JJoshOfficial))
 * Special thanks to **Google Gemini** for assisting in improving and fixing the code.
+
+<img width="2555" height="1286" alt="Screenshot 2026-12-08 231743" src="https://github.com/user-attachments/assets/9f387d29-4e7f-4509-9b54-c085dc384c12" />
+<img width="2557" height="1286" alt="Screenshot 2026-12-08 231734" src="https://github.com/user-attachments/assets/68c58dce-cf69-4190-8f70-96bafa9b07e6" />
+<img width="2547" height="1282" alt="Screenshot 2026-12-08 231658" src="https://github.com/user-attachments/assets/bd556c2a-2881-43ef-9dad-c8ff3a2a77db" />
+<img width="2557" height="1285" alt="Screenshot 2026-12-08 231647" src="https://github.com/user-attachments/assets/f0d3c693-1ca2-475a-b2dd-ed5ac1214833" />
+<img width="2555" height="1297" alt="Screenshot 2026-12-08 231625" src="https://github.com/user-attachments/assets/a61c9482-5795-4f93-90ab-4252e4c163b1" />
